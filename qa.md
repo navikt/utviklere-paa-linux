@@ -1,7 +1,7 @@
 # Spørsmål og svar
 
 ## Hvilken Linux-distribusjon bør jeg velge?
-Sjekk hvilken distribusjon som støttes offisielt og fungerer  [naisdevice](https://docs.nais.io/operate/naisdevice/how-to/install/).
+Sjekk hvilken distribusjon som støttes offisielt og fungerer med [naisdevice](https://docs.nais.io/operate/naisdevice/how-to/install/).
 
 ## Hvordan kobler jeg meg til det trådløse nettverket «NAV» i Fyrstikkalléen 1?
 
