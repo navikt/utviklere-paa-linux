@@ -89,3 +89,7 @@ sudo apt update
 # 4. Installer Zoom
 sudo apt install zoom
 ```
+
+## Bruke autoinstall for raskere oppsett av Ubuntu
+Følg oppskriften på:
+https://github.com/MikAoJk/ubuntu-autoinstall-config#automated-installation-of-ubuntu
