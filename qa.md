@@ -26,7 +26,7 @@ Før du begynner:
 
 - Ha en USB-minnepinne med den nyeste Ubuntu LTS-versjonen klar (Service Desk i Fyrstikkalléen 1 kan låne ut tomme USB-minnepinner).
 
-> [!CAUTION]
+> [!Advarsel]
 > Før du installerer Linux på den bærbare maskinen, må du aktivere Secure Boot.
 
 Fremgangsmåte:
