@@ -1,7 +1,8 @@
 # Bestill en Linux-PC
 
 ## PC-er
-TBD
+- https://www.dustin.no/product/5020100283/thinkpad-p16s-g5
+- https://www.dustin.no/product/5020043787/zbook-ultra-g1a
 
 ## Bestillingsinstruksjoner
 
