@@ -1,7 +1,7 @@
 # Spørsmål og svar
 
 ## Hvilken Linux-distribusjon bør jeg velge?
-Sjekk hvilken distribusjon som støttes offisielt og fungerer  [naisdevice](https://docs.nais.io/operate/naisdevice/how-to/install/).
+Sjekk hvilken distribusjon som støttes offisielt og fungerer med [naisdevice](https://docs.nais.io/operate/naisdevice/how-to/install/).
 
 ## Hvordan kobler jeg meg til det trådløse nettverket «NAV» i Fyrstikkalléen 1?
 
@@ -26,7 +26,7 @@ Før du begynner:
 
 - Ha en USB-minnepinne med den nyeste Ubuntu LTS-versjonen klar (Service Desk i Fyrstikkalléen 1 kan låne ut tomme USB-minnepinner).
 
-> [!CAUTION]
+> [!Advarsel]
 > Før du installerer Linux på den bærbare maskinen, må du aktivere Secure Boot.
 
 Fremgangsmåte:
@@ -89,3 +89,7 @@ sudo apt update
 # 4. Installer Zoom
 sudo apt install zoom
 ```
+
+## Bruke autoinstall for raskere oppsett av Ubuntu
+Følg oppskriften på:
+https://github.com/MikAoJk/ubuntu-autoinstall-config#automated-installation-of-ubuntu
